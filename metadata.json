@@ -1,0 +1,6 @@
+{
+  "name": "Bamnang Coffee",
+  "description": "Coffee-shop order system for Phnom Penh with a Telegram customer bot, private staff dashboard, and daily owner sales summary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,28 @@
+# Dependencies and build outputs
+node_modules/
+dist/
+build/
+coverage/
+
+# Environment and secret files (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+.secrets
+.secrets.*
+secrets.*
+*.secret
+*.pem
+*.key
+
+# Cloudflare Wrangler
+.wrangler/
+
+# Supabase CLI temporary files
+.supabase/
+supabase/.temp/
+supabase/.branches/
+
+# OS and logs
+.DS_Store
+*.log

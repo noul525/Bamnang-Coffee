@@ -1,0 +1,21 @@
+project_id = "bamnang-coffee"
+
+[api]
+enabled = true
+port = 54321
+
+[db]
+port = 54322
+major_version = 15
+
+[functions.telegram-webhook]
+verify_jwt = false
+entrypoint = "./functions/telegram-webhook/index.ts"
+
+[functions.admin-actions]
+verify_jwt = false
+entrypoint = "./functions/admin-actions/index.ts"
+
+[functions.scheduled-jobs]
+verify_jwt = false
+entrypoint = "./functions/scheduled-jobs/index.ts"
